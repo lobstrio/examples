@@ -1,0 +1,19 @@
+{
+  "name": "lobstrio-example-ai-sdk-x-monitoring",
+  "version": "1.0.0",
+  "private": true,
+  "description": "What X says about a brand today, summarised by a Vercel AI SDK agent with lobstr.io's tools.",
+  "type": "module",
+  "scripts": {
+    "start": "node monitor.js",
+    "fake": "node fake.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^4.0.110",
+    "ai": "^7.0.183",
+    "lobstrio": "^1.1.0"
+  }
+}
