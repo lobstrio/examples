@@ -1,6 +1,6 @@
 # lobstr.io examples
 
-Agents that read the web with [lobstr.io](https://www.lobstr.io): one call per page of a site, JSON back in seconds,
+Agents that read the web with [lobstr.io](https://www.lobstr.io?utm_source=examples&utm_medium=readme): one call per page of a site, JSON back in seconds,
 the same fields every time. Each example is one folder, a file or two of code, and a README that says what it does,
 what it costs and how to run it.
 
@@ -26,6 +26,6 @@ operation if you ask.
 
 ## Links
 
-- Docs: https://docs.lobstr.io
+- Docs: https://docs.lobstr.io?utm_source=examples&utm_medium=readme
 - Every operation: https://api.lobstr.io/v2/catalog.md
-- Agents: https://docs.lobstr.io/agents
+- Agents: https://docs.lobstr.io/agents?utm_source=examples&utm_medium=readme
