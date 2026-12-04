@@ -18,8 +18,8 @@ address, rating.
 
 ## What it costs
 
-- lobstr.io: 20 credits for the Google Maps search (one page of up to 20 places, whatever `--max`), then 1 credit a
-  website: about 25 credits for 5 leads, 40 for 20. A failed call and reading the catalog are free.
+- lobstr.io: 1 credit for the Google Maps search (one page of up to 20 places, whatever `--max`), then 1 credit a
+  website: about 6 credits for 5 leads, 21 for 20. A failed call and reading the catalog are free.
 - Anthropic: the tokens of a few steps of `claude-sonnet-5-5`, about one a website.
 
 ## Run it

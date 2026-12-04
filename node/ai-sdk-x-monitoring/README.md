@@ -31,8 +31,8 @@ Without one, the search answers `account_required` (free), and the agent says so
 
 ## What it costs
 
-- lobstr.io: 20 credits for each page of tweets (20 tweets), so 20 to 60 credits a run with 3 pages at most; an
-  empty page, a failed call and reading the catalog are free.
+- lobstr.io: 1 credit for each page of tweets (20 tweets), so 1 to 3 credits a run with 3 pages at most; an empty
+  page, a failed call and reading the catalog are free.
 - Anthropic: the tokens of a few steps of `claude-sonnet-5-5`.
 
 ## Run it
@@ -60,7 +60,7 @@ node fake.js "Tesla"
 The same agent with the AI SDK's mock model (`MockLanguageModelV4` from `ai/test`) in Claude's place: it calls the
 tools for real, against the API with your `LOBSTR_API_KEY`, then writes its summary from what they answered. It
 finds the operations for "tweets about a brand", reads `x/tweets/search`'s contract (free), and, as an X search needs
-an account and costs 20 credits, searches Google News for the brand's last day instead (`google_news/articles/search`,
+an account, searches Google News for the brand's last day instead (`google_news/articles/search`,
 5 articles, 1 credit). It prints each tool call, its answer, the summary and the credits spent.
 
 ## The files

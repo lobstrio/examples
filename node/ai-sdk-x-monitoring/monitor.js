@@ -18,7 +18,7 @@ export function instructions(brand) {
 
 Search X with the x_tweets_search tool: the query \`"${brand}" since:${today()} lang:en\`, the tab "latest", and ask
 only for the fields you read: text, url, created_at, like_count, retweet_count, author.handle, author.follower_count.
-A page is 20 tweets and costs 20 credits: follow \`next\` (call the tool again with it, as it is) for 3 pages at most.
+A page is 20 tweets and costs 1 credit: follow \`next\` (call the tool again with it, as it is) for 3 pages at most.
 
 Then answer in a few lines: what people talk about, the overall tone, and the 3 to 5 tweets that matter most (the
 most liked, or from the largest accounts), each with its link. If a search fails, say why in one line, with the
