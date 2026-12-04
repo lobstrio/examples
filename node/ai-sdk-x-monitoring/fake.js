@@ -1,6 +1,6 @@
 // The agent's wiring, end to end, without an LLM key: the AI SDK's mock model stands in for Claude and calls
 // lobstr.io's tools for real (the API, with LOBSTR_API_KEY), then writes its summary from what they answered.
-// An X search needs a connected account and costs 20 credits a page, so the mock reads x/tweets/search's contract
+// An X search needs a connected account, so the mock reads x/tweets/search's contract
 // (free) and searches Google News instead (1 credit), through the same tools.
 //
 //   node fake.js "Tesla"

@@ -1,7 +1,7 @@
 """--fake: a scripted chat model in Claude's place, to run the example without an LLM key.
 
 It makes the calls a model would make, from what the tools answered: the Google Maps search, the
-contacts of the first place with a website (one only: the run costs 21 credits), then save_leads.
+contacts of the first place with a website (one only: the run costs 2 credits), then save_leads.
 The tools, the agent loop and the lobstr.io calls are the real ones.
 """
 
